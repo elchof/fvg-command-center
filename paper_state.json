@@ -1,5 +1,5 @@
 {
-  "balance": 135.81,
+  "balance": 139.73,
   "positions": {
     "SPY": {
       "trade_id": "SPY_20261127_222234",
@@ -121,50 +121,20 @@
       "expires_candle_idx_ref": "2026-11-27 09:30:00-05:00",
       "entry_time": "2026-11-27 09:45:00-05:00"
     },
-    "BTC-USD": {
-      "trade_id": "BTC-USD_20261128_040910",
-      "symbol": "BTC-USD",
-      "direction": "SHORT",
-      "session": "CRYPTO_24_7",
-      "status": "PENDING",
-      "fvg_time": "2026-11-27 21:45:00-05:00",
-      "created_at": "2026-11-28 04:09:10 UTC",
-      "entry_price": 59994.599609375,
-      "sl_price": 60206.02,
-      "tp_price": 59571.75882812501,
-      "risk_amount": 1.31,
-      "expires_candle_idx_ref": "2026-11-27 21:45:00-05:00",
-      "entry_time": null
-    },
     "ETH-USD": {
-      "trade_id": "ETH-USD_20261128_040911",
+      "trade_id": "ETH-USD_20261128_130445",
       "symbol": "ETH-USD",
-      "direction": "SHORT",
-      "session": "CRYPTO_24_7",
-      "status": "PENDING",
-      "fvg_time": "2026-11-27 21:45:00-05:00",
-      "created_at": "2026-11-28 04:09:11 UTC",
-      "entry_price": 1665.3250122070312,
-      "sl_price": 1671.2071430664062,
-      "tp_price": 1653.5607504882814,
-      "risk_amount": 1.33,
-      "expires_candle_idx_ref": "2026-11-27 21:45:00-05:00",
-      "entry_time": null
-    },
-    "SOL-USD": {
-      "trade_id": "SOL-USD_20261128_040911",
-      "symbol": "SOL-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
       "status": "OPEN",
-      "fvg_time": "2026-11-27 19:00:00-05:00",
-      "created_at": "2026-11-28 04:09:11 UTC",
-      "entry_price": 71.4900016784668,
-      "sl_price": 71.1828834411621,
-      "tp_price": 72.10423815307618,
-      "risk_amount": 1.36,
-      "expires_candle_idx_ref": "2026-11-27 19:00:00-05:00",
-      "entry_time": "2026-11-27 22:15:00-05:00"
+      "fvg_time": "2026-11-28 07:00:00-05:00",
+      "created_at": "2026-11-28 13:04:45 UTC",
+      "entry_price": 1646.2900390625,
+      "sl_price": 1640.5358811767578,
+      "tp_price": 1657.7983548339844,
+      "risk_amount": 1.41,
+      "expires_candle_idx_ref": "2026-11-28 07:00:00-05:00",
+      "entry_time": "2026-11-28 07:45:00-05:00"
     }
   },
   "seen_fvgs": [
@@ -216,6 +186,7 @@
     "MSFT|2026-11-27 09:30:00-05:00|LONG",
     "BTC-USD|2026-11-27 21:45:00-05:00|SHORT",
     "ETH-USD|2026-11-27 21:45:00-05:00|SHORT",
-    "SOL-USD|2026-11-27 19:00:00-05:00|LONG"
+    "SOL-USD|2026-11-27 19:00:00-05:00|LONG",
+    "ETH-USD|2026-11-28 07:00:00-05:00|LONG"
   ]
 }
