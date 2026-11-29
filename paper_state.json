@@ -1,5 +1,5 @@
 {
-  "balance": 141.11,
+  "balance": 136.91,
   "positions": {
     "SPY": {
       "trade_id": "SPY_20261127_222234",
@@ -122,48 +122,48 @@
       "entry_time": "2026-11-27 09:45:00-05:00"
     },
     "BTC-USD": {
-      "trade_id": "BTC-USD_20261129_092940",
+      "trade_id": "BTC-USD_20261129_180851",
       "symbol": "BTC-USD",
-      "direction": "SHORT",
+      "direction": "LONG",
       "session": "CRYPTO_24_7",
       "status": "PENDING",
-      "fvg_time": "2026-11-29 03:30:00-05:00",
-      "created_at": "2026-11-29 09:29:40 UTC",
-      "entry_price": 59048.66015625,
-      "sl_price": 59318.232011328124,
-      "tp_price": 58509.51644609375,
-      "risk_amount": 1.38,
-      "expires_candle_idx_ref": "2026-11-29 03:30:00-05:00",
+      "fvg_time": "2026-11-29 09:45:00-05:00",
+      "created_at": "2026-11-29 18:08:51 UTC",
+      "entry_price": 59726.736328125,
+      "sl_price": 59500.49076210937,
+      "tp_price": 60179.22746015625,
+      "risk_amount": 1.4,
+      "expires_candle_idx_ref": "2026-11-29 09:45:00-05:00",
       "entry_time": null
     },
     "ETH-USD": {
-      "trade_id": "ETH-USD_20261129_092940",
+      "trade_id": "ETH-USD_20261129_180851",
       "symbol": "ETH-USD",
       "direction": "SHORT",
       "session": "CRYPTO_24_7",
       "status": "PENDING",
-      "fvg_time": "2026-11-29 03:30:00-05:00",
-      "created_at": "2026-11-29 09:29:40 UTC",
-      "entry_price": 1637.39501953125,
-      "sl_price": 1646.9447072998046,
-      "tp_price": 1618.2956439941408,
-      "risk_amount": 1.41,
-      "expires_candle_idx_ref": "2026-11-29 03:30:00-05:00",
+      "fvg_time": "2026-11-29 12:30:00-05:00",
+      "created_at": "2026-11-29 18:08:51 UTC",
+      "entry_price": 1657.4249877929688,
+      "sl_price": 1664.8864427001954,
+      "tp_price": 1642.5020779785154,
+      "risk_amount": 1.38,
+      "expires_candle_idx_ref": "2026-11-29 12:30:00-05:00",
       "entry_time": null
     },
     "SOL-USD": {
-      "trade_id": "SOL-USD_20261129_092940",
+      "trade_id": "SOL-USD_20261129_180852",
       "symbol": "SOL-USD",
-      "direction": "SHORT",
+      "direction": "LONG",
       "session": "CRYPTO_24_7",
       "status": "PENDING",
-      "fvg_time": "2026-11-29 03:30:00-05:00",
-      "created_at": "2026-11-29 09:29:40 UTC",
-      "entry_price": 70.38000106811523,
-      "sl_price": 70.84708033752442,
-      "tp_price": 69.44584252929687,
-      "risk_amount": 1.41,
-      "expires_candle_idx_ref": "2026-11-29 03:30:00-05:00",
+      "fvg_time": "2026-11-29 08:30:00-05:00",
+      "created_at": "2026-11-29 18:08:52 UTC",
+      "entry_price": 71.05000305175781,
+      "sl_price": 70.43295844116211,
+      "tp_price": 72.28409227294921,
+      "risk_amount": 1.37,
+      "expires_candle_idx_ref": "2026-11-29 08:30:00-05:00",
       "entry_time": null
     }
   },
@@ -224,6 +224,9 @@
     "ETH-USD|2026-11-28 13:00:00-05:00|SHORT",
     "BTC-USD|2026-11-29 03:30:00-05:00|SHORT",
     "ETH-USD|2026-11-29 03:30:00-05:00|SHORT",
-    "SOL-USD|2026-11-29 03:30:00-05:00|SHORT"
+    "SOL-USD|2026-11-29 03:30:00-05:00|SHORT",
+    "BTC-USD|2026-11-29 09:45:00-05:00|LONG",
+    "ETH-USD|2026-11-29 12:30:00-05:00|SHORT",
+    "SOL-USD|2026-11-29 08:30:00-05:00|LONG"
   ]
 }
