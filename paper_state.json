@@ -1,5 +1,5 @@
 {
-  "balance": 138.32,
+  "balance": 139.68,
   "positions": {
     "SPY": {
       "trade_id": "SPY_20261127_222234",
@@ -122,34 +122,34 @@
       "entry_time": "2026-11-27 09:45:00-05:00"
     },
     "BTC-USD": {
-      "trade_id": "BTC-USD_20261128_205136",
+      "trade_id": "BTC-USD_20261129_014218",
       "symbol": "BTC-USD",
-      "direction": "LONG",
+      "direction": "SHORT",
       "session": "CRYPTO_24_7",
       "status": "OPEN",
-      "fvg_time": "2026-11-28 11:00:00-05:00",
-      "created_at": "2026-11-28 20:51:36 UTC",
-      "entry_price": 59343.26953125,
-      "sl_price": 59159.96231835937,
-      "tp_price": 59709.883957031256,
-      "risk_amount": 1.4,
-      "expires_candle_idx_ref": "2026-11-28 11:00:00-05:00",
-      "entry_time": "2026-11-28 11:30:00-05:00"
+      "fvg_time": "2026-11-28 19:30:00-05:00",
+      "created_at": "2026-11-29 01:42:18 UTC",
+      "entry_price": 59198.734375,
+      "sl_price": 59320.64240859375,
+      "tp_price": 58954.918307812506,
+      "risk_amount": 1.37,
+      "expires_candle_idx_ref": "2026-11-28 19:30:00-05:00",
+      "entry_time": "2026-11-28 20:00:00-05:00"
     },
     "ETH-USD": {
-      "trade_id": "ETH-USD_20261128_205136",
+      "trade_id": "ETH-USD_20261129_014218",
       "symbol": "ETH-USD",
       "direction": "SHORT",
       "session": "CRYPTO_24_7",
       "status": "OPEN",
-      "fvg_time": "2026-11-28 14:15:00-05:00",
-      "created_at": "2026-11-28 20:51:36 UTC",
-      "entry_price": 1646.1099853515625,
-      "sl_price": 1648.6147961669922,
-      "tp_price": 1641.1003637207032,
-      "risk_amount": 1.38,
-      "expires_candle_idx_ref": "2026-11-28 14:15:00-05:00",
-      "entry_time": "2026-11-28 15:00:00-05:00"
+      "fvg_time": "2026-11-28 13:00:00-05:00",
+      "created_at": "2026-11-29 01:42:18 UTC",
+      "entry_price": 1646.1150512695312,
+      "sl_price": 1650.5049998168945,
+      "tp_price": 1637.3351541748048,
+      "risk_amount": 1.4,
+      "expires_candle_idx_ref": "2026-11-28 13:00:00-05:00",
+      "entry_time": "2026-11-28 13:30:00-05:00"
     }
   },
   "seen_fvgs": [
@@ -204,6 +204,8 @@
     "SOL-USD|2026-11-27 19:00:00-05:00|LONG",
     "ETH-USD|2026-11-28 07:00:00-05:00|LONG",
     "BTC-USD|2026-11-28 11:00:00-05:00|LONG",
-    "ETH-USD|2026-11-28 14:15:00-05:00|SHORT"
+    "ETH-USD|2026-11-28 14:15:00-05:00|SHORT",
+    "BTC-USD|2026-11-28 19:30:00-05:00|SHORT",
+    "ETH-USD|2026-11-28 13:00:00-05:00|SHORT"
   ]
 }
