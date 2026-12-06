@@ -1,5 +1,5 @@
 {
-  "balance": 158.56,
+  "balance": 160.71,
   "positions": {
     "EURUSD=X": {
       "trade_id": "EURUSD=X_20261204_155127",
@@ -58,60 +58,41 @@
       "runner_sl": 424.6124643249512,
       "last_checked_ts": "2026-12-04 15:45:00-05:00"
     },
-    "ETH-USD": {
-      "trade_id": "ETH-USD_20261205_130929",
-      "symbol": "ETH-USD",
-      "direction": "SHORT",
-      "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2026-12-05 07:30:00-05:00",
-      "created_at": "2026-12-05 13:09:29 UTC",
-      "entry_price": 1342.8099975585938,
-      "sl_price": 1376.907696533203,
-      "tp_price": 1274.614599609375,
-      "risk_amount": 1.51,
-      "expires_candle_idx_ref": "2026-12-05 07:30:00-05:00",
-      "entry_time": "2026-12-05 12:15:00-05:00",
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 1376.907696533203,
-      "last_checked_ts": "2026-12-05 21:00:00-05:00"
-    },
     "BTC-USD": {
-      "trade_id": "BTC-USD_20261206_022539",
+      "trade_id": "BTC-USD_20261206_104528",
       "symbol": "BTC-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2026-12-05 20:30:00-05:00",
-      "created_at": "2026-12-06 02:25:39 UTC",
-      "entry_price": 43323.25,
-      "sl_price": 42885.472742578124,
-      "tp_price": 44198.80451484375,
-      "risk_amount": 1.6,
-      "expires_candle_idx_ref": "2026-12-05 20:30:00-05:00",
-      "entry_time": "2026-12-05 20:45:00-05:00",
+      "status": "PENDING",
+      "fvg_time": "2026-12-06 05:00:00-05:00",
+      "created_at": "2026-12-06 10:45:28 UTC",
+      "entry_price": 44433.556640625,
+      "sl_price": 43943.386471875,
+      "tp_price": 45413.896978125005,
+      "risk_amount": 1.62,
+      "expires_candle_idx_ref": "2026-12-06 05:00:00-05:00",
+      "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 42885.472742578124
+      "runner_sl": 43943.386471875
     },
     "SOL-USD": {
-      "trade_id": "SOL-USD_20261206_022539",
+      "trade_id": "SOL-USD_20261206_104528",
       "symbol": "SOL-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
       "status": "PENDING",
-      "fvg_time": "2026-12-05 20:30:00-05:00",
-      "created_at": "2026-12-06 02:25:39 UTC",
-      "entry_price": 57.829999923706055,
-      "sl_price": 57.18427962684631,
-      "tp_price": 59.12144051742554,
-      "risk_amount": 1.59,
-      "expires_candle_idx_ref": "2026-12-05 20:30:00-05:00",
+      "fvg_time": "2026-12-06 02:30:00-05:00",
+      "created_at": "2026-12-06 10:45:28 UTC",
+      "entry_price": 58.65999984741211,
+      "sl_price": 58.28417191543579,
+      "tp_price": 59.411655711364745,
+      "risk_amount": 1.61,
+      "expires_candle_idx_ref": "2026-12-06 02:30:00-05:00",
       "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 57.18427962684631
+      "runner_sl": 58.28417191543579
     }
   },
   "seen_fvgs": [
@@ -227,6 +208,8 @@
     "BTC-USD|2026-12-05 13:45:00-05:00|SHORT",
     "SOL-USD|2026-12-05 13:45:00-05:00|SHORT",
     "BTC-USD|2026-12-05 20:30:00-05:00|LONG",
-    "SOL-USD|2026-12-05 20:30:00-05:00|LONG"
+    "SOL-USD|2026-12-05 20:30:00-05:00|LONG",
+    "BTC-USD|2026-12-06 05:00:00-05:00|LONG",
+    "SOL-USD|2026-12-06 02:30:00-05:00|LONG"
   ]
 }
