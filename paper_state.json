@@ -6,7 +6,7 @@
       "symbol": "BTC-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "PENDING",
+      "status": "OPEN",
       "fvg_time": "2026-12-17 12:15:00-05:00",
       "created_at": "2026-12-17 18:05:01 UTC",
       "entry_price": 45923.673828125,
@@ -14,17 +14,18 @@
       "tp_price": 46618.75481015624,
       "risk_amount": 1.99,
       "expires_candle_idx_ref": "2026-12-17 12:15:00-05:00",
-      "entry_time": null,
+      "entry_time": "2026-12-17 14:15:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 45576.13333710938
+      "runner_sl": 45576.13333710938,
+      "last_checked_ts": "2026-12-17 16:30:00-05:00"
     },
     "ETH-USD": {
       "trade_id": "ETH-USD_20261217_180501",
       "symbol": "ETH-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "PENDING",
+      "status": "OPEN",
       "fvg_time": "2026-12-17 12:15:00-05:00",
       "created_at": "2026-12-17 18:05:01 UTC",
       "entry_price": 1487.5250244140625,
@@ -32,17 +33,18 @@
       "tp_price": 1526.108739477539,
       "risk_amount": 2.03,
       "expires_candle_idx_ref": "2026-12-17 12:15:00-05:00",
-      "entry_time": null,
+      "entry_time": "2026-12-17 13:00:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 1468.2331668823242
+      "runner_sl": 1468.2331668823242,
+      "last_checked_ts": "2026-12-17 16:30:00-05:00"
     },
     "SOL-USD": {
       "trade_id": "SOL-USD_20261217_180502",
       "symbol": "SOL-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "PENDING",
+      "status": "OPEN",
       "fvg_time": "2026-12-17 12:15:00-05:00",
       "created_at": "2026-12-17 18:05:02 UTC",
       "entry_price": 57.89500045776367,
@@ -50,28 +52,11 @@
       "tp_price": 58.95647750930786,
       "risk_amount": 2.01,
       "expires_candle_idx_ref": "2026-12-17 12:15:00-05:00",
-      "entry_time": null,
+      "entry_time": "2026-12-17 13:30:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 57.36426193199158
-    },
-    "GBPUSD=X": {
-      "trade_id": "GBPUSD=X_20261217_180502",
-      "symbol": "GBPUSD=X",
-      "direction": "LONG",
-      "session": "NY",
-      "status": "PENDING",
-      "fvg_time": "2026-12-17 11:15:00-05:00",
-      "created_at": "2026-12-17 18:05:02 UTC",
-      "entry_price": 1.275746762752533,
-      "sl_price": 1.2726717351436616,
-      "tp_price": 1.2818968179702757,
-      "risk_amount": 2.05,
-      "expires_candle_idx_ref": "2026-12-17 11:15:00-05:00",
-      "entry_time": null,
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 1.2726717351436616
+      "runner_sl": 57.36426193199158,
+      "last_checked_ts": "2026-12-17 16:30:00-05:00"
     },
     "SPY": {
       "trade_id": "SPY_20261217_180502",
@@ -125,7 +110,8 @@
       "entry_time": "2026-12-17 10:30:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 371.0428785736084
+      "runner_sl": 371.0428785736084,
+      "last_checked_ts": "2026-12-17 15:45:00-05:00"
     },
     "META": {
       "trade_id": "META_20261217_180503",
@@ -143,25 +129,8 @@
       "entry_time": "2026-12-17 11:00:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 710.071
-    },
-    "NVDA": {
-      "trade_id": "NVDA_20261217_180503",
-      "symbol": "NVDA",
-      "direction": "LONG",
-      "session": "NY",
-      "status": "PENDING",
-      "fvg_time": "2026-12-17 09:45:00-05:00",
-      "created_at": "2026-12-17 18:05:03 UTC",
-      "entry_price": 128.99500274658203,
-      "sl_price": 122.9877,
-      "tp_price": 141.0096082397461,
-      "risk_amount": 2.09,
-      "expires_candle_idx_ref": "2026-12-17 09:45:00-05:00",
-      "entry_time": null,
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 122.9877
+      "runner_sl": 710.071,
+      "last_checked_ts": "2026-12-17 15:45:00-05:00"
     },
     "GOOGL": {
       "trade_id": "GOOGL_20261217_180503",
@@ -197,7 +166,8 @@
       "entry_time": "2026-12-17 12:15:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 437.76621655883787
+      "runner_sl": 437.76621655883787,
+      "last_checked_ts": "2026-12-17 15:45:00-05:00"
     }
   },
   "seen_fvgs": [
