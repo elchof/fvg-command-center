@@ -1,44 +1,6 @@
 {
-  "balance": 264.73,
+  "balance": 278.02,
   "positions": {
-    "BTC-USD": {
-      "trade_id": "BTC-USD_20261222_104036",
-      "symbol": "BTC-USD",
-      "direction": "LONG",
-      "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2026-12-22 03:45:00-05:00",
-      "created_at": "2026-12-22 10:40:36 UTC",
-      "entry_price": 45325.298828125,
-      "sl_price": 44859.85340976562,
-      "tp_price": 46256.189664843754,
-      "risk_amount": 2.7,
-      "expires_candle_idx_ref": "2026-12-22 03:45:00-05:00",
-      "entry_time": "2026-12-22 04:30:00-05:00",
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 44859.85340976562,
-      "last_checked_ts": "2026-12-22 12:15:00-05:00"
-    },
-    "SOL-USD": {
-      "trade_id": "SOL-USD_20261222_104036",
-      "symbol": "SOL-USD",
-      "direction": "LONG",
-      "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2026-12-22 03:45:00-05:00",
-      "created_at": "2026-12-22 10:40:36 UTC",
-      "entry_price": 57.239999771118164,
-      "sl_price": 56.72432654228211,
-      "tp_price": 58.27134622879028,
-      "risk_amount": 2.64,
-      "expires_candle_idx_ref": "2026-12-22 03:45:00-05:00",
-      "entry_time": "2026-12-22 04:30:00-05:00",
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 56.72432654228211,
-      "last_checked_ts": "2026-12-22 12:15:00-05:00"
-    },
     "EURUSD=X": {
       "trade_id": "EURUSD=X_20261222_104036",
       "symbol": "EURUSD=X",
@@ -56,25 +18,7 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 1.0680409637331962,
-      "last_checked_ts": "2026-12-22 12:15:00-05:00"
-    },
-    "ETH-USD": {
-      "trade_id": "ETH-USD_20261222_174259",
-      "symbol": "ETH-USD",
-      "direction": "SHORT",
-      "session": "CRYPTO_24_7",
-      "status": "PENDING",
-      "fvg_time": "2026-12-22 12:15:00-05:00",
-      "created_at": "2026-12-22 17:42:59 UTC",
-      "entry_price": 1467.3350219726562,
-      "sl_price": 1472.4572895996093,
-      "tp_price": 1457.09048671875,
-      "risk_amount": 2.62,
-      "expires_candle_idx_ref": "2026-12-22 12:15:00-05:00",
-      "entry_time": null,
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 1472.4572895996093
+      "last_checked_ts": "2026-12-22 17:00:00-05:00"
     },
     "GC=F": {
       "trade_id": "GC=F_20261222_174259",
@@ -92,7 +36,8 @@
       "entry_time": "2026-12-22 12:15:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 3593.840531176758
+      "runner_sl": 3593.840531176758,
+      "last_checked_ts": "2026-12-22 16:45:00-05:00"
     },
     "SI=F": {
       "trade_id": "SI=F_20261222_174259",
@@ -110,43 +55,8 @@
       "entry_time": "2026-12-22 11:15:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 41.075893830871586
-    },
-    "SPY": {
-      "trade_id": "SPY_20261222_174300",
-      "symbol": "SPY",
-      "direction": "SHORT",
-      "session": "NY",
-      "status": "PENDING",
-      "fvg_time": "2026-12-22 09:45:00-05:00",
-      "created_at": "2026-12-22 17:43:00 UTC",
-      "entry_price": 729.5249938964844,
-      "sl_price": 732.123192791748,
-      "tp_price": 724.3285961059571,
-      "risk_amount": 2.67,
-      "expires_candle_idx_ref": "2026-12-22 09:45:00-05:00",
-      "entry_time": null,
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 732.123192791748
-    },
-    "QQQ": {
-      "trade_id": "QQQ_20261222_174300",
-      "symbol": "QQQ",
-      "direction": "SHORT",
-      "session": "NY",
-      "status": "PENDING",
-      "fvg_time": "2026-12-22 09:45:00-05:00",
-      "created_at": "2026-12-22 17:43:00 UTC",
-      "entry_price": 672.051025390625,
-      "sl_price": 678.6578858581543,
-      "tp_price": 658.8373044555665,
-      "risk_amount": 2.67,
-      "expires_candle_idx_ref": "2026-12-22 09:45:00-05:00",
-      "entry_time": null,
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 678.6578858581543
+      "runner_sl": 41.075893830871586,
+      "last_checked_ts": "2026-12-22 16:45:00-05:00"
     },
     "AAPL": {
       "trade_id": "AAPL_20261222_174300",
@@ -164,7 +74,8 @@
       "entry_time": "2026-12-22 11:30:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 343.17432864990235
+      "runner_sl": 343.17432864990235,
+      "last_checked_ts": "2026-12-22 15:45:00-05:00"
     },
     "TSLA": {
       "trade_id": "TSLA_20261222_174301",
@@ -182,32 +93,15 @@
       "entry_time": "2026-12-22 10:15:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 395.26953398742677
-    },
-    "META": {
-      "trade_id": "META_20261222_174301",
-      "symbol": "META",
-      "direction": "LONG",
-      "session": "NY",
-      "status": "PENDING",
-      "fvg_time": "2026-12-22 10:30:00-05:00",
-      "created_at": "2026-12-22 17:43:01 UTC",
-      "entry_price": 729.3512573242188,
-      "sl_price": 725.42745,
-      "tp_price": 737.1988719726562,
-      "risk_amount": 2.65,
-      "expires_candle_idx_ref": "2026-12-22 10:30:00-05:00",
-      "entry_time": null,
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 725.42745
+      "runner_sl": 395.26953398742677,
+      "last_checked_ts": "2026-12-22 15:45:00-05:00"
     },
     "MSFT": {
       "trade_id": "MSFT_20261222_174301",
       "symbol": "MSFT",
       "direction": "SHORT",
       "session": "NY",
-      "status": "PENDING",
+      "status": "OPEN",
       "fvg_time": "2026-12-22 11:15:00-05:00",
       "created_at": "2026-12-22 17:43:01 UTC",
       "entry_price": 458.19500732421875,
@@ -215,10 +109,65 @@
       "tp_price": 453.8929863891601,
       "risk_amount": 2.65,
       "expires_candle_idx_ref": "2026-12-22 11:15:00-05:00",
+      "entry_time": "2026-12-22 13:15:00-05:00",
+      "partial_taken": false,
+      "realized_r": 0.0,
+      "runner_sl": 460.34601779174807,
+      "last_checked_ts": "2026-12-22 15:45:00-05:00"
+    },
+    "BTC-USD": {
+      "trade_id": "BTC-USD_20261222_222955",
+      "symbol": "BTC-USD",
+      "direction": "LONG",
+      "session": "CRYPTO_24_7",
+      "status": "PENDING",
+      "fvg_time": "2026-12-22 15:30:00-05:00",
+      "created_at": "2026-12-22 22:29:55 UTC",
+      "entry_price": 45875.025390625,
+      "sl_price": 45366.431653125,
+      "tp_price": 46892.212865625,
+      "risk_amount": 2.72,
+      "expires_candle_idx_ref": "2026-12-22 15:30:00-05:00",
       "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 460.34601779174807
+      "runner_sl": 45366.431653125
+    },
+    "ETH-USD": {
+      "trade_id": "ETH-USD_20261222_222955",
+      "symbol": "ETH-USD",
+      "direction": "LONG",
+      "session": "CRYPTO_24_7",
+      "status": "PENDING",
+      "fvg_time": "2026-12-22 16:30:00-05:00",
+      "created_at": "2026-12-22 22:29:55 UTC",
+      "entry_price": 1533.5549926757812,
+      "sl_price": 1519.0780574707032,
+      "tp_price": 1562.5088630859373,
+      "risk_amount": 2.69,
+      "expires_candle_idx_ref": "2026-12-22 16:30:00-05:00",
+      "entry_time": null,
+      "partial_taken": false,
+      "realized_r": 0.0,
+      "runner_sl": 1519.0780574707032
+    },
+    "SOL-USD": {
+      "trade_id": "SOL-USD_20261222_222955",
+      "symbol": "SOL-USD",
+      "direction": "LONG",
+      "session": "CRYPTO_24_7",
+      "status": "PENDING",
+      "fvg_time": "2026-12-22 17:00:00-05:00",
+      "created_at": "2026-12-22 22:29:55 UTC",
+      "entry_price": 60.86000061035156,
+      "sl_price": 60.353964610290525,
+      "tp_price": 61.87207261047364,
+      "risk_amount": 2.78,
+      "expires_candle_idx_ref": "2026-12-22 17:00:00-05:00",
+      "entry_time": null,
+      "partial_taken": false,
+      "realized_r": 0.0,
+      "runner_sl": 60.353964610290525
     }
   },
   "seen_fvgs": [
@@ -514,6 +463,9 @@
     "AAPL|2026-12-22 11:15:00-05:00|SHORT",
     "TSLA|2026-12-22 09:30:00-05:00|SHORT",
     "META|2026-12-22 10:30:00-05:00|LONG",
-    "MSFT|2026-12-22 11:15:00-05:00|SHORT"
+    "MSFT|2026-12-22 11:15:00-05:00|SHORT",
+    "BTC-USD|2026-12-22 15:30:00-05:00|LONG",
+    "ETH-USD|2026-12-22 16:30:00-05:00|LONG",
+    "SOL-USD|2026-12-22 17:00:00-05:00|LONG"
   ]
 }
