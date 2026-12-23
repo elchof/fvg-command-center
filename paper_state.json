@@ -1,5 +1,5 @@
 {
-  "balance": 275.3,
+  "balance": 264.15,
   "positions": {
     "AAPL": {
       "trade_id": "AAPL_20261222_174300",
@@ -18,7 +18,7 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 343.17432864990235,
-      "last_checked_ts": "2026-12-22 15:45:00-05:00"
+      "last_checked_ts": "2026-12-23 11:15:00-05:00"
     },
     "TSLA": {
       "trade_id": "TSLA_20261222_174301",
@@ -37,7 +37,7 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 395.26953398742677,
-      "last_checked_ts": "2026-12-22 15:45:00-05:00"
+      "last_checked_ts": "2026-12-23 11:15:00-05:00"
     },
     "MSFT": {
       "trade_id": "MSFT_20261222_174301",
@@ -56,7 +56,7 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 460.34601779174807,
-      "last_checked_ts": "2026-12-22 15:45:00-05:00"
+      "last_checked_ts": "2026-12-23 11:15:00-05:00"
     },
     "SOL-USD": {
       "trade_id": "SOL-USD_20261223_024836",
@@ -75,79 +75,115 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 57.82421883087158,
-      "last_checked_ts": "2026-12-23 03:45:00-05:00"
+      "last_checked_ts": "2026-12-23 11:15:00-05:00"
     },
     "BTC-USD": {
-      "trade_id": "BTC-USD_20261223_091110",
+      "trade_id": "BTC-USD_20261223_164014",
       "symbol": "BTC-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2026-12-23 02:15:00-05:00",
-      "created_at": "2026-12-23 09:11:10 UTC",
-      "entry_price": 47269.7890625,
-      "sl_price": 47069.163706640626,
-      "tp_price": 47671.03977421875,
-      "risk_amount": 2.81,
-      "expires_candle_idx_ref": "2026-12-23 02:15:00-05:00",
-      "entry_time": "2026-12-23 02:30:00-05:00",
+      "status": "PENDING",
+      "fvg_time": "2026-12-23 11:00:00-05:00",
+      "created_at": "2026-12-23 16:40:14 UTC",
+      "entry_price": 46483.3046875,
+      "sl_price": 46231.114707421875,
+      "tp_price": 46987.68464765625,
+      "risk_amount": 2.72,
+      "expires_candle_idx_ref": "2026-12-23 11:00:00-05:00",
+      "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 47069.163706640626
+      "runner_sl": 46231.114707421875
     },
     "ETH-USD": {
-      "trade_id": "ETH-USD_20261223_091110",
+      "trade_id": "ETH-USD_20261223_164015",
       "symbol": "ETH-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2026-12-22 23:30:00-05:00",
-      "created_at": "2026-12-23 09:11:10 UTC",
-      "entry_price": 1520.1349487304688,
-      "sl_price": 1514.018626940918,
-      "tp_price": 1532.3675923095702,
-      "risk_amount": 2.81,
-      "expires_candle_idx_ref": "2026-12-22 23:30:00-05:00",
-      "entry_time": "2026-12-23 00:00:00-05:00",
+      "status": "PENDING",
+      "fvg_time": "2026-12-23 11:00:00-05:00",
+      "created_at": "2026-12-23 16:40:15 UTC",
+      "entry_price": 1493.5799560546875,
+      "sl_price": 1486.601325,
+      "tp_price": 1507.5372181640623,
+      "risk_amount": 2.7,
+      "expires_candle_idx_ref": "2026-12-23 11:00:00-05:00",
+      "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 1514.018626940918
+      "runner_sl": 1486.601325
     },
     "GC=F": {
-      "trade_id": "GC=F_20261223_091110",
+      "trade_id": "GC=F_20261223_164016",
       "symbol": "GC=F",
-      "direction": "LONG",
-      "session": "LONDON",
-      "status": "OPEN",
-      "fvg_time": "2026-12-23 02:45:00-05:00",
-      "created_at": "2026-12-23 09:11:10 UTC",
-      "entry_price": 3618.949951171875,
-      "sl_price": 3607.0391623535156,
-      "tp_price": 3642.7715288085938,
-      "risk_amount": 2.78,
-      "expires_candle_idx_ref": "2026-12-23 02:45:00-05:00",
-      "entry_time": "2026-12-23 03:00:00-05:00",
+      "direction": "SHORT",
+      "session": "NY",
+      "status": "PENDING",
+      "fvg_time": "2026-12-23 08:45:00-05:00",
+      "created_at": "2026-12-23 16:40:16 UTC",
+      "entry_price": 3606.6500244140625,
+      "sl_price": 3618.2616923339842,
+      "tp_price": 3583.426688574219,
+      "risk_amount": 2.67,
+      "expires_candle_idx_ref": "2026-12-23 08:45:00-05:00",
+      "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 3607.0391623535156
+      "runner_sl": 3618.2616923339842
     },
     "SI=F": {
-      "trade_id": "SI=F_20261223_091110",
+      "trade_id": "SI=F_20261223_164016",
       "symbol": "SI=F",
-      "direction": "LONG",
-      "session": "LONDON",
+      "direction": "SHORT",
+      "session": "NY",
       "status": "OPEN",
-      "fvg_time": "2026-12-23 02:45:00-05:00",
-      "created_at": "2026-12-23 09:11:10 UTC",
-      "entry_price": 41.5,
-      "sl_price": 41.275870779418945,
-      "tp_price": 41.94825844116211,
-      "risk_amount": 2.75,
-      "expires_candle_idx_ref": "2026-12-23 02:45:00-05:00",
-      "entry_time": "2026-12-23 03:00:00-05:00",
+      "fvg_time": "2026-12-23 08:45:00-05:00",
+      "created_at": "2026-12-23 16:40:16 UTC",
+      "entry_price": 41.25250053405762,
+      "sl_price": 41.59415915260315,
+      "tp_price": 40.56918329696656,
+      "risk_amount": 2.64,
+      "expires_candle_idx_ref": "2026-12-23 08:45:00-05:00",
+      "entry_time": "2026-12-23 09:30:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 41.275870779418945
+      "runner_sl": 41.59415915260315
+    },
+    "SPY": {
+      "trade_id": "SPY_20261223_164017",
+      "symbol": "SPY",
+      "direction": "LONG",
+      "session": "NY",
+      "status": "OPEN",
+      "fvg_time": "2026-12-23 09:45:00-05:00",
+      "created_at": "2026-12-23 16:40:17 UTC",
+      "entry_price": 729.6025085449219,
+      "sl_price": 727.637250970459,
+      "tp_price": 733.5330236938476,
+      "risk_amount": 2.64,
+      "expires_candle_idx_ref": "2026-12-23 09:45:00-05:00",
+      "entry_time": "2026-12-23 10:15:00-05:00",
+      "partial_taken": false,
+      "realized_r": 0.0,
+      "runner_sl": 727.637250970459
+    },
+    "META": {
+      "trade_id": "META_20261223_164018",
+      "symbol": "META",
+      "direction": "SHORT",
+      "session": "NY",
+      "status": "PENDING",
+      "fvg_time": "2026-12-23 11:00:00-05:00",
+      "created_at": "2026-12-23 16:40:18 UTC",
+      "entry_price": 726.7649841308594,
+      "sl_price": 730.1430143249512,
+      "tp_price": 720.0089237426757,
+      "risk_amount": 2.64,
+      "expires_candle_idx_ref": "2026-12-23 11:00:00-05:00",
+      "entry_time": null,
+      "partial_taken": false,
+      "realized_r": 0.0,
+      "runner_sl": 730.1430143249512
     }
   },
   "seen_fvgs": [
@@ -452,6 +488,12 @@
     "BTC-USD|2026-12-23 02:15:00-05:00|LONG",
     "ETH-USD|2026-12-22 23:30:00-05:00|LONG",
     "GC=F|2026-12-23 02:45:00-05:00|LONG",
-    "SI=F|2026-12-23 02:45:00-05:00|LONG"
+    "SI=F|2026-12-23 02:45:00-05:00|LONG",
+    "BTC-USD|2026-12-23 11:00:00-05:00|LONG",
+    "ETH-USD|2026-12-23 11:00:00-05:00|LONG",
+    "GC=F|2026-12-23 08:45:00-05:00|SHORT",
+    "SI=F|2026-12-23 08:45:00-05:00|SHORT",
+    "SPY|2026-12-23 09:45:00-05:00|LONG",
+    "META|2026-12-23 11:00:00-05:00|SHORT"
   ]
 }
