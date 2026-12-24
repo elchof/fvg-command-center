@@ -1,5 +1,5 @@
 {
-  "balance": 256.2,
+  "balance": 262.3,
   "positions": {
     "AAPL": {
       "trade_id": "AAPL_20261222_174300",
@@ -75,62 +75,7 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 57.82421883087158,
-      "last_checked_ts": "2026-12-23 16:15:00-05:00"
-    },
-    "SPY": {
-      "trade_id": "SPY_20261223_164017",
-      "symbol": "SPY",
-      "direction": "LONG",
-      "session": "NY",
-      "status": "OPEN",
-      "fvg_time": "2026-12-23 09:45:00-05:00",
-      "created_at": "2026-12-23 16:40:17 UTC",
-      "entry_price": 729.6025085449219,
-      "sl_price": 727.637250970459,
-      "tp_price": 733.5330236938476,
-      "risk_amount": 2.64,
-      "expires_candle_idx_ref": "2026-12-23 09:45:00-05:00",
-      "entry_time": "2026-12-23 10:15:00-05:00",
-      "partial_taken": true,
-      "realized_r": 1.0,
-      "runner_sl": 734.7520337785993,
-      "last_checked_ts": "2026-12-23 15:45:00-05:00"
-    },
-    "GC=F": {
-      "trade_id": "GC=F_20261223_213716",
-      "symbol": "GC=F",
-      "direction": "LONG",
-      "session": "NY",
-      "status": "PENDING",
-      "fvg_time": "2026-12-23 11:30:00-05:00",
-      "created_at": "2026-12-23 21:37:16 UTC",
-      "entry_price": 3597.0999755859375,
-      "sl_price": 3589.4410688232424,
-      "tp_price": 3612.4177891113277,
-      "risk_amount": 2.61,
-      "expires_candle_idx_ref": "2026-12-23 11:30:00-05:00",
-      "entry_time": null,
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 3589.4410688232424
-    },
-    "SI=F": {
-      "trade_id": "SI=F_20261223_213716",
-      "symbol": "SI=F",
-      "direction": "LONG",
-      "session": "NY",
-      "status": "PENDING",
-      "fvg_time": "2026-12-23 11:30:00-05:00",
-      "created_at": "2026-12-23 21:37:16 UTC",
-      "entry_price": 41.310001373291016,
-      "sl_price": 41.12588806800842,
-      "tp_price": 41.6782279838562,
-      "risk_amount": 2.59,
-      "expires_candle_idx_ref": "2026-12-23 11:30:00-05:00",
-      "entry_time": null,
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 41.12588806800842
+      "last_checked_ts": "2026-12-23 20:30:00-05:00"
     }
   },
   "seen_fvgs": [
