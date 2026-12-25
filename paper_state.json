@@ -1,5 +1,5 @@
 {
-  "balance": 252.17,
+  "balance": 246.94,
   "positions": {
     "BTC-USD": {
       "trade_id": "BTC-USD_20261224_153459",
@@ -18,26 +18,7 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 48123.5152921875,
-      "last_checked_ts": "2026-12-24 15:30:00-05:00"
-    },
-    "GBPUSD=X": {
-      "trade_id": "GBPUSD=X_20261224_153459",
-      "symbol": "GBPUSD=X",
-      "direction": "LONG",
-      "session": "NY",
-      "status": "OPEN",
-      "fvg_time": "2026-12-24 10:00:00-05:00",
-      "created_at": "2026-12-24 15:34:59 UTC",
-      "entry_price": 1.280188798904419,
-      "sl_price": 1.2784482780218125,
-      "tp_price": 1.2836698406696319,
-      "risk_amount": 2.68,
-      "expires_candle_idx_ref": "2026-12-24 10:00:00-05:00",
-      "entry_time": "2026-12-24 10:45:00-05:00",
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 1.2784482780218125,
-      "last_checked_ts": "2026-12-24 15:30:00-05:00"
+      "last_checked_ts": "2026-12-24 19:30:00-05:00"
     },
     "SI=F": {
       "trade_id": "SI=F_20261224_153500",
@@ -187,22 +168,22 @@
       "runner_sl": 1525.9974094116212
     },
     "SOL-USD": {
-      "trade_id": "SOL-USD_20261224_204924",
+      "trade_id": "SOL-USD_20261225_005310",
       "symbol": "SOL-USD",
-      "direction": "SHORT",
+      "direction": "LONG",
       "session": "CRYPTO_24_7",
       "status": "PENDING",
-      "fvg_time": "2026-12-24 13:45:00-05:00",
-      "created_at": "2026-12-24 20:49:24 UTC",
-      "entry_price": 60.329999923706055,
-      "sl_price": 61.02610245780945,
-      "tp_price": 58.93779485549926,
-      "risk_amount": 2.55,
-      "expires_candle_idx_ref": "2026-12-24 13:45:00-05:00",
+      "fvg_time": "2026-12-24 19:00:00-05:00",
+      "created_at": "2026-12-25 00:53:10 UTC",
+      "entry_price": 60.85500144958496,
+      "sl_price": 60.2239765422821,
+      "tp_price": 62.11705126419068,
+      "risk_amount": 2.5,
+      "expires_candle_idx_ref": "2026-12-24 19:00:00-05:00",
       "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 61.02610245780945
+      "runner_sl": 60.2239765422821
     }
   },
   "seen_fvgs": [
@@ -531,6 +512,7 @@
     "GOOGL|2026-12-24 09:45:00-05:00|LONG",
     "MSFT|2026-12-24 09:30:00-05:00|LONG",
     "ETH-USD|2026-12-24 15:30:00-05:00|LONG",
-    "SOL-USD|2026-12-24 13:45:00-05:00|SHORT"
+    "SOL-USD|2026-12-24 13:45:00-05:00|SHORT",
+    "SOL-USD|2026-12-24 19:00:00-05:00|LONG"
   ]
 }
