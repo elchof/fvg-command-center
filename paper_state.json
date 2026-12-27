@@ -1,5 +1,5 @@
 {
-  "balance": 269.95,
+  "balance": 264.61,
   "positions": {
     "SI=F": {
       "trade_id": "SI=F_20261224_153500",
@@ -147,43 +147,43 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 60.5760566947937,
-      "last_checked_ts": "2026-12-26 20:15:00-05:00"
+      "last_checked_ts": "2026-12-27 02:30:00-05:00"
     },
     "BTC-USD": {
-      "trade_id": "BTC-USD_20261227_013812",
+      "trade_id": "BTC-USD_20261227_074935",
       "symbol": "BTC-USD",
-      "direction": "SHORT",
+      "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2026-12-26 20:00:00-05:00",
-      "created_at": "2026-12-27 01:38:12 UTC",
-      "entry_price": 49262.26171875,
-      "sl_price": 49405.40098359375,
-      "tp_price": 48975.98318906251,
-      "risk_amount": 2.64,
-      "expires_candle_idx_ref": "2026-12-26 20:00:00-05:00",
-      "entry_time": "2026-12-26 20:15:00-05:00",
+      "status": "PENDING",
+      "fvg_time": "2026-12-27 02:15:00-05:00",
+      "created_at": "2026-12-27 07:49:35 UTC",
+      "entry_price": 49377.83984375,
+      "sl_price": 49267.72117265625,
+      "tp_price": 49598.077185937495,
+      "risk_amount": 2.67,
+      "expires_candle_idx_ref": "2026-12-27 02:15:00-05:00",
+      "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 49405.40098359375
+      "runner_sl": 49267.72117265625
     },
     "ETH-USD": {
-      "trade_id": "ETH-USD_20261227_013813",
+      "trade_id": "ETH-USD_20261227_074935",
       "symbol": "ETH-USD",
-      "direction": "SHORT",
+      "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2026-12-26 20:00:00-05:00",
-      "created_at": "2026-12-27 01:38:12 UTC",
-      "entry_price": 1577.97998046875,
-      "sl_price": 1581.408125,
-      "tp_price": 1571.1236914062501,
-      "risk_amount": 2.7,
-      "expires_candle_idx_ref": "2026-12-26 20:00:00-05:00",
-      "entry_time": "2026-12-26 20:15:00-05:00",
+      "status": "PENDING",
+      "fvg_time": "2026-12-27 02:15:00-05:00",
+      "created_at": "2026-12-27 07:49:35 UTC",
+      "entry_price": 1582.864990234375,
+      "sl_price": 1579.6420688232422,
+      "tp_price": 1589.3108330566406,
+      "risk_amount": 2.65,
+      "expires_candle_idx_ref": "2026-12-27 02:15:00-05:00",
+      "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 1581.408125
+      "runner_sl": 1579.6420688232422
     }
   },
   "seen_fvgs": [
@@ -529,6 +529,8 @@
     "BTC-USD|2026-12-26 16:30:00-05:00|SHORT",
     "ETH-USD|2026-12-26 16:15:00-05:00|SHORT",
     "BTC-USD|2026-12-26 20:00:00-05:00|SHORT",
-    "ETH-USD|2026-12-26 20:00:00-05:00|SHORT"
+    "ETH-USD|2026-12-26 20:00:00-05:00|SHORT",
+    "BTC-USD|2026-12-27 02:15:00-05:00|LONG",
+    "ETH-USD|2026-12-27 02:15:00-05:00|LONG"
   ]
 }
