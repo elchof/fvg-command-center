@@ -1,5 +1,5 @@
 {
-  "balance": 248.6,
+  "balance": 249.99,
   "positions": {
     "SI=F": {
       "trade_id": "SI=F_20261230_144414",
@@ -18,25 +18,6 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 40.80592037315369
-    },
-    "BTC-USD": {
-      "trade_id": "BTC-USD_20261231_164027",
-      "symbol": "BTC-USD",
-      "direction": "SHORT",
-      "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2026-12-31 11:15:00-05:00",
-      "created_at": "2026-12-31 16:40:27 UTC",
-      "entry_price": 49544.134765625,
-      "sl_price": 50227.54178320312,
-      "tp_price": 48177.32073046875,
-      "risk_amount": 2.49,
-      "expires_candle_idx_ref": "2026-12-31 11:15:00-05:00",
-      "entry_time": "2026-12-31 17:00:00-05:00",
-      "partial_taken": false,
-      "realized_r": 0.0,
-      "runner_sl": 50227.54178320312,
-      "last_checked_ts": "2027-01-01 13:00:00-05:00"
     },
     "NVDA": {
       "trade_id": "NVDA_20261231_164029",
@@ -113,41 +94,59 @@
       "runner_sl": 338.8138767791748,
       "last_checked_ts": "2026-12-31 15:45:00-05:00"
     },
-    "ETH-USD": {
-      "trade_id": "ETH-USD_20270101_181647",
-      "symbol": "ETH-USD",
-      "direction": "LONG",
+    "BTC-USD": {
+      "trade_id": "BTC-USD_20270101_234452",
+      "symbol": "BTC-USD",
+      "direction": "SHORT",
       "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2027-01-01 12:15:00-05:00",
-      "created_at": "2027-01-01 18:16:47 UTC",
-      "entry_price": 1617.5150146484375,
-      "sl_price": 1609.839,
-      "tp_price": 1632.8670439453126,
-      "risk_amount": 2.43,
-      "expires_candle_idx_ref": "2027-01-01 12:15:00-05:00",
-      "entry_time": "2027-01-01 12:45:00-05:00",
+      "status": "PENDING",
+      "fvg_time": "2027-01-01 16:30:00-05:00",
+      "created_at": "2027-01-01 23:44:52 UTC",
+      "entry_price": 48174.5,
+      "sl_price": 48806.2082578125,
+      "tp_price": 46911.083484375005,
+      "risk_amount": 2.55,
+      "expires_candle_idx_ref": "2027-01-01 16:30:00-05:00",
+      "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 1609.839
+      "runner_sl": 48806.2082578125
+    },
+    "ETH-USD": {
+      "trade_id": "ETH-USD_20270101_234453",
+      "symbol": "ETH-USD",
+      "direction": "SHORT",
+      "session": "CRYPTO_24_7",
+      "status": "PENDING",
+      "fvg_time": "2027-01-01 16:30:00-05:00",
+      "created_at": "2027-01-01 23:44:53 UTC",
+      "entry_price": 1579.5449829101562,
+      "sl_price": 1603.2903178833008,
+      "tp_price": 1532.0543129638672,
+      "risk_amount": 2.52,
+      "expires_candle_idx_ref": "2027-01-01 16:30:00-05:00",
+      "entry_time": null,
+      "partial_taken": false,
+      "realized_r": 0.0,
+      "runner_sl": 1603.2903178833008
     },
     "SOL-USD": {
-      "trade_id": "SOL-USD_20270101_181647",
+      "trade_id": "SOL-USD_20270101_234453",
       "symbol": "SOL-USD",
-      "direction": "LONG",
+      "direction": "SHORT",
       "session": "CRYPTO_24_7",
-      "status": "OPEN",
-      "fvg_time": "2027-01-01 12:15:00-05:00",
-      "created_at": "2027-01-01 18:16:47 UTC",
-      "entry_price": 60.84499931335449,
-      "sl_price": 60.523945779418945,
-      "tp_price": 61.48710638122559,
-      "risk_amount": 2.49,
-      "expires_candle_idx_ref": "2027-01-01 12:15:00-05:00",
-      "entry_time": "2027-01-01 12:45:00-05:00",
+      "status": "PENDING",
+      "fvg_time": "2027-01-01 16:15:00-05:00",
+      "created_at": "2027-01-01 23:44:53 UTC",
+      "entry_price": 60.01499938964844,
+      "sl_price": 60.61606161041259,
+      "tp_price": 58.812874948120125,
+      "risk_amount": 2.5,
+      "expires_candle_idx_ref": "2027-01-01 16:15:00-05:00",
+      "entry_time": null,
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 60.523945779418945
+      "runner_sl": 60.61606161041259
     }
   },
   "seen_fvgs": [
@@ -562,6 +561,9 @@
     "ETH-USD|2027-01-01 00:15:00-05:00|LONG",
     "SOL-USD|2027-01-01 05:00:00-05:00|LONG",
     "ETH-USD|2027-01-01 12:15:00-05:00|LONG",
-    "SOL-USD|2027-01-01 12:15:00-05:00|LONG"
+    "SOL-USD|2027-01-01 12:15:00-05:00|LONG",
+    "BTC-USD|2027-01-01 16:30:00-05:00|SHORT",
+    "ETH-USD|2027-01-01 16:30:00-05:00|SHORT",
+    "SOL-USD|2027-01-01 16:15:00-05:00|SHORT"
   ]
 }
