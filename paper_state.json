@@ -1,5 +1,5 @@
 {
-  "balance": 243.49,
+  "balance": 248.6,
   "positions": {
     "SI=F": {
       "trade_id": "SI=F_20261230_144414",
@@ -36,7 +36,7 @@
       "partial_taken": false,
       "realized_r": 0.0,
       "runner_sl": 50227.54178320312,
-      "last_checked_ts": "2027-01-01 05:00:00-05:00"
+      "last_checked_ts": "2027-01-01 13:00:00-05:00"
     },
     "NVDA": {
       "trade_id": "NVDA_20261231_164029",
@@ -114,40 +114,40 @@
       "last_checked_ts": "2026-12-31 15:45:00-05:00"
     },
     "ETH-USD": {
-      "trade_id": "ETH-USD_20270101_101757",
+      "trade_id": "ETH-USD_20270101_181647",
       "symbol": "ETH-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "PENDING",
-      "fvg_time": "2027-01-01 00:15:00-05:00",
-      "created_at": "2027-01-01 10:17:57 UTC",
-      "entry_price": 1588.885009765625,
-      "sl_price": 1585.8814350585938,
-      "tp_price": 1594.8921591796875,
-      "risk_amount": 2.46,
-      "expires_candle_idx_ref": "2027-01-01 00:15:00-05:00",
-      "entry_time": null,
+      "status": "OPEN",
+      "fvg_time": "2027-01-01 12:15:00-05:00",
+      "created_at": "2027-01-01 18:16:47 UTC",
+      "entry_price": 1617.5150146484375,
+      "sl_price": 1609.839,
+      "tp_price": 1632.8670439453126,
+      "risk_amount": 2.43,
+      "expires_candle_idx_ref": "2027-01-01 12:15:00-05:00",
+      "entry_time": "2027-01-01 12:45:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 1585.8814350585938
+      "runner_sl": 1609.839
     },
     "SOL-USD": {
-      "trade_id": "SOL-USD_20270101_101757",
+      "trade_id": "SOL-USD_20270101_181647",
       "symbol": "SOL-USD",
       "direction": "LONG",
       "session": "CRYPTO_24_7",
-      "status": "PENDING",
-      "fvg_time": "2027-01-01 05:00:00-05:00",
-      "created_at": "2027-01-01 10:17:57 UTC",
-      "entry_price": 60.4950008392334,
-      "sl_price": 60.28397191543579,
-      "tp_price": 60.91705868682861,
-      "risk_amount": 2.43,
-      "expires_candle_idx_ref": "2027-01-01 05:00:00-05:00",
-      "entry_time": null,
+      "status": "OPEN",
+      "fvg_time": "2027-01-01 12:15:00-05:00",
+      "created_at": "2027-01-01 18:16:47 UTC",
+      "entry_price": 60.84499931335449,
+      "sl_price": 60.523945779418945,
+      "tp_price": 61.48710638122559,
+      "risk_amount": 2.49,
+      "expires_candle_idx_ref": "2027-01-01 12:15:00-05:00",
+      "entry_time": "2027-01-01 12:45:00-05:00",
       "partial_taken": false,
       "realized_r": 0.0,
-      "runner_sl": 60.28397191543579
+      "runner_sl": 60.523945779418945
     }
   },
   "seen_fvgs": [
@@ -560,6 +560,8 @@
     "QQQ|2026-12-31 10:45:00-05:00|SHORT",
     "AAPL|2026-12-31 10:45:00-05:00|SHORT",
     "ETH-USD|2027-01-01 00:15:00-05:00|LONG",
-    "SOL-USD|2027-01-01 05:00:00-05:00|LONG"
+    "SOL-USD|2027-01-01 05:00:00-05:00|LONG",
+    "ETH-USD|2027-01-01 12:15:00-05:00|LONG",
+    "SOL-USD|2027-01-01 12:15:00-05:00|LONG"
   ]
 }
